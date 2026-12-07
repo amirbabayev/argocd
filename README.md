@@ -62,6 +62,14 @@ kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.pas
 Connect this repository in the Argo CD UI or CLI and point an Application resource to `demo-dev` (for raw manifests) or `HelmCharts` (for Helm releases).
 
 ---
+## Deployment Preview
+
+### Applications Overview (App-of-Apps Pattern)
+![Argo CD Applications Dashboard](docs/argocd-dashboard.png)
+
+### Application Resource Tree
+![Argo CD Resource Tree](docs/argocd-resource-tree.png)
+
 
 *Maintained by [Amir Babayev](https://www.google.com/search?q=https://github.com/amirbabayev) as part of hands-on Cloud & DevOps engineering practice.*
 
